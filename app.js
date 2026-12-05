@@ -15,6 +15,7 @@ function sendJson(res, status, body) {
 }
 
 export function handle(req, res) {
+  console.log(`${new Date().toISOString()} ${req.method} ${req.url}`);
   const path = new URL(req.url, 'http://localhost').pathname;
 
   if (req.method === 'GET' && path === '/') {
