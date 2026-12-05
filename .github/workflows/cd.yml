@@ -7,7 +7,7 @@ on:
 
 env:
   # Zmień na nazwę swojej aplikacji w Azure App Service
-  AZURE_WEBAPP_NAME: sklep-mini
+  AZURE_WEBAPP_NAME: sklep-mini-gmarczak
 
 jobs:
   test:
