@@ -1,6 +1,7 @@
 # Sklep mini
 
 Prosta aplikacja webowa (Node.js, bez zależności) stworzona jako projekt zaliczeniowy z CI/CD.
+Działająca aplikacja: https://sklep-mini-gmarczak-cjgsf4excqhcdmds.swedencentral-01.azurewebsites.net/
 
 ## Endpointy
 
