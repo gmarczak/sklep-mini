@@ -6,6 +6,7 @@ export const products = [
   { id: 2, name: 'Kawa mielona 250 g', price: 24.9 },
   { id: 3, name: 'Kubek ceramiczny', price: 19.0 },
   { id: 4, name: 'Zaparzacz do kawy', price: 49.0 },
+  { id: 5, name: 'Kawa w saszetce', price: 13.5 }
 ];
 
 function sendJson(res, status, body) {
